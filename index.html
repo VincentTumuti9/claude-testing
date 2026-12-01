@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chieni Supermarket | Nyeri Town's Trusted Family Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Ticker -->
+  <div class="top-ticker">
+    <div class="ticker-left">
+      <span class="pulse-dot"></span>
+      <span><strong>Chieni Supermarket Nyeri Town</strong> • Open Daily 6:30 AM – 9:30 PM</span>
+    </div>
+    <div class="ticker-right">
+      <span>🔥 Weekend Mega Deals end in: <strong id="countdown">04:59:59</strong></span>
+    </div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark">C</div>
+        <div>
+          <span class="brand-name">Chieni</span>
+          <span class="brand-sub">SUPERMARKET • NYERI</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#deals">Hot Deals</a>
+        <a href="#aisles">Shop Aisles</a>
+        <a href="#loyalty">Rewards</a>
+        <a href="#branch">Nyeri Branch</a>
+      </nav>
+
+      <div class="search-box">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="searchInput" placeholder="Search milk, bread, rice, avocados..." />
+      </div>
+
+      <div class="nav-controls">
+        <button class="icon-btn" id="managerModeBtn" title="Manager Access">
+          <span id="managerLockIcon">🔒</span>
+          <span id="managerModeLabel">Manager</span>
+        </button>
+
+        <button class="icon-btn" id="themeToggle" title="Switch Light/Dark Mode">
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <button class="icon-btn" id="wishlistFilterBtn" title="Saved Favorites">
+          <span>❤️</span>
+          <span class="mini-count" id="wishCount">0</span>
+        </button>
+
+        <button class="basket-btn" id="openCartBtn">
+          <span>🛒 Basket</span>
+          <span class="basket-pill" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Bento Hero Section -->
+  <section class="bento-hero">
+    <div class="bento-main">
+      <div class="eyebrow">⭐ NYERI TOWN'S #1 FAMILY SUPERMARKET</div>
+      <h1>Fresh Highland Groceries &amp; Everyday Savings in Nyeri.</h1>
+      <p>From crisp morning bread out of our in-house oven to farm-fresh Nyeri produce and unbeatable household bundle prices—shop online for 35-minute delivery or quick CBD pickup.</p>
+      <div class="hero-cta-group">
+        <a href="#aisles" class="btn-solid">Shop Fresh Aisles</a>
+        <a href="#deals" class="btn-outline">View Today's Offers</a>
+      </div>
+      <div class="trust-strip">
+        <div><strong>12,000+</strong><span>Happy Nyeri Families</span></div>
+        <div class="divider"></div>
+        <div><strong>35 Mins</strong><span>Express Town Delivery</span></div>
+        <div class="divider"></div>
+        <div><strong>M-Pesa</strong><span>Fast STK &amp; Till Pay</span></div>
+      </div>
+    </div>
+
+    <div class="bento-side">
+      <div class="bento-card-top">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="Chieni Supermarket Fresh Produce" />
+        <div class="floating-badge">
+          <span class="badge-title">🥬 Morning Harvest Guarantee</span>
+          <span class="badge-sub">Restocked daily at 6:00 AM from Nyeri &amp; Karatina farms</span>
+        </div>
+      </div>
+      <div class="bento-card-bottom">
+        <div>
+          <span class="promo-pill">FREE NYERI DELIVERY</span>
+          <h3>Spend KES 2,500+</h3>
+          <p>Zero delivery fee to Nyeri CBD, King'ong'o, Skuta, Ruring'u &amp; Kamakwa.</p>
+        </div>
+        <a href="#aisles" class="arrow-circle">↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Shop at Chieni (4 Pillars) -->
+  <section class="pillars-section">
+    <div class="pillars-grid">
+      <div class="pillar-card">
+        <div class="pillar-icon">🚜</div>
+        <h3>Farm-Direct Freshness</h3>
+        <p>Sourced directly from Mount Kenya &amp; Nyeri farmers so your greens and dairy last longer.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">🥖</div>
+        <h3>In-House Hot Bakery</h3>
+        <p>Warm loaves, mandazis, cakes, and croissants baked fresh every morning at our Nyeri branch.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">🏷️</div>
+        <h3>Honest Wholesale Prices</h3>
+        <p>Save up to 20% on monthly family staples like rice, cooking oil, sugar, and tea leaves.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">🛵</div>
+        <h3>Express Rider Dispatch</h3>
+        <p>Order from your phone and receive packed groceries at your gate in under 45 minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hot Deals Banner -->
+  <section class="deals-highlight" id="deals">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">LIMITED TIME SAVINGS</span>
+        <h2>This Week's Chieni Super Savers</h2>
+      </div>
+      <p class="muted-note">Prices valid while stocks last at Chieni Supermarket Nyeri Town</p>
+    </div>
+
+    <div class="deal-banners">
+      <div class="deal-promo-card blue-grad">
+        <div>
+          <span class="deal-chip">SAVE KES 140</span>
+          <h3>Family Breakfast Combo</h3>
+          <p>2L Fresh Milk + Chieni Wholemeal Loaf + 500g Ketepa Tea Leaves</p>
+          <div class="deal-price-row">
+            <span class="new-price">KES 495</span>
+            <span class="old-price">KES 635</span>
+          </div>
+          <button class="deal-btn" onclick="addBundleToCart('Family Breakfast Combo', 495)">+ Add Combo to Basket</button>
+        </div>
+        <div class="deal-emoji">🥐</div>
+      </div>
+
+      <div class="deal-promo-card navy-grad">
+        <div>
+          <span class="deal-chip">SAVE KES 210</span>
+          <h3>Monthly Pantry Mega Pack</h3>
+          <p>2kg Pishori Rice + 2L Sunflower Oil + 2kg Kenyan Brown Sugar</p>
+          <div class="deal-price-row">
+            <span class="new-price">KES 1,190</span>
+            <span class="old-price">KES 1,400</span>
+          </div>
+          <button class="deal-btn" onclick="addBundleToCart('Monthly Pantry Mega Pack', 1190)">+ Add Combo to Basket</button>
+        </div>
+        <div class="deal-emoji">🛒</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Storefront Aisles -->
+  <main class="store-section" id="aisles">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">FRESH AISLES</span>
+        <h2>Shop All Departments</h2>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="category-tabs" id="categoryFilters">
+        <button class="tab active" data-category="all">All Aisles</button>
+        <button class="tab" data-category="produce">🥑 Fresh Produce</button>
+        <button class="tab" data-category="dairy">🥛 Dairy &amp; Eggs</button>
+        <button class="tab" data-category="bakery">🥐 Chieni Bakery</button>
+        <button class="tab" data-category="pantry">🍚 Pantry &amp; Grains</button>
+        <button class="tab" data-category="beverages">☕ Tea &amp; Beverages</button>
+        <button class="tab" data-category="household">🧼 Household</button>
+      </div>
+
+      <div class="toolbar-right">
+        <!-- Hidden from customers; shown only when Manager Mode is unlocked -->
+        <button class="add-product-btn hidden" id="openAddProductBtn">+ Add Product</button>
+
+        <div class="sort-box">
+          <label for="sortSelect">Sort by:</label>
+          <select id="sortSelect">
+            <option value="featured">Most Popular</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Customer Rating</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid" id="productGrid"></div>
+  </main>
+
+  <!-- Chieni Loyalty Club Banner -->
+  <section class="loyalty-section" id="loyalty">
+    <div class="loyalty-card">
+      <div class="loyalty-text">
+        <span class="promo-pill">CHIENI REWARDS CLUB</span>
+        <h2>Earn Points Every Time You Shop in Nyeri!</h2>
+        <p>Get <strong>1 Chieni Point for every KES 100</strong> spent online or at the till. Redeem points instantly for free bread, milk, or shopping vouchers.</p>
+        <form class="loyalty-form" id="loyaltyForm">
+          <input type="tel" id="loyaltyPhone" placeholder="Enter your phone number (07XX XXX XXX)" required />
+          <button type="submit">Join Free &amp; Get 50 Bonus Points</button>
+        </form>
+      </div>
+      <div class="loyalty-visual">
+        <div class="vip-card">
+          <div class="vip-top">
+            <span>CHIENI SUPERMARKET</span>
+            <span>NYERI VIP</span>
+          </div>
+          <div class="vip-mid">
+            <small>ACTIVE MEMBER CARD</small>
+            <h4>50 BONUS PTS</h4>
+          </div>
+          <div class="vip-bot">
+            <span>Valid Online &amp; In-Store</span>
+            <span>★ ★ ★ ★ ★</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nyeri Customer Reviews -->
+  <section class="reviews-section">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">TRUSTED LOCALLY</span>
+        <h2>What Nyeri Shoppers Say</h2>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Their morning brown bread and fresh milk are unmatched in Nyeri Town. Ordering online saved me the evening queue after work!"</p>
+        <div class="reviewer">
+          <div class="avatar">MW</div>
+          <div>
+            <strong>Mary Wanjiku</strong>
+            <span>Skuta, Nyeri</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Clean aisles, friendly staff, and the M-Pesa delivery to King'ong'o arrived in 30 minutes with all my vegetables still crisp."</p>
+        <div class="reviewer">
+          <div class="avatar">DK</div>
+          <div>
+            <strong>David Kamau</strong>
+            <span>King'ong'o, Nyeri</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Best prices on monthly household shopping in town. The combo offers help our family budget stretch much further."</p>
+        <div class="reviewer">
+          <div class="avatar">GN</div>
+          <div>
+            <strong>Grace Nyambura</strong>
+            <span>Ruring'u, Nyeri</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Nyeri Town Branch & Delivery Card -->
+  <section class="branch-banner" id="branch">
+    <div class="branch-grid">
+      <div>
+        <span class="eyebrow">VISIT OUR FLAGSHIP STORE</span>
+        <h2>Chieni Supermarket — Nyeri Town</h2>
+        <p>Located right in Nyeri Town CBD with convenient customer parking, a hot deli &amp; bakery counter, and express online order pickup.</p>
+        <div class="branch-badges">
+          <span>💳 M-Pesa &amp; Cards Accepted</span>
+          <span>🅿️ Customer Parking</span>
+          <span>❄️ Cold-Chain Freshness</span>
+        </div>
+      </div>
+      <div class="branch-details">
+        <div class="detail-item">
+          <span>📍</span>
+          <div>
+            <strong>Store Location</strong>
+            <p>Nyeri Town CBD, Nyeri County, Kenya</p>
+          </div>
+        </div>
+        <div class="detail-item">
+          <span>🕒</span>
+          <div>
+            <strong>Opening Hours</strong>
+            <p>Monday – Sunday: 6:30 AM – 9:30 PM EAT</p>
+          </div>
+        </div>
+        <div class="detail-item">
+          <span>📞</span>
+          <div>
+            <strong>Nyeri Customer Care &amp; Orders</strong>
+            <p>0700 000 000 • orders@chienisupermarket.co.ke</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-Out Basket Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop">
+    <aside class="basket-drawer">
+      <div class="drawer-header">
+        <div>
+          <h3>Your Chieni Basket</h3>
+          <span class="drawer-sub" id="drawerItemCount">0 items selected</span>
+        </div>
+        <button class="round-close" id="closeCartBtn">&times;</button>
+      </div>
+
+      <div class="free-ship-card">
+        <div class="ship-text" id="deliveryText">Add <strong>KES 2,500</strong> for free Nyeri delivery</div>
+        <div class="bar-bg"><div class="bar-fill" id="progressFill"></div></div>
+      </div>
+
+      <div class="drawer-items" id="cartItems"></div>
+
+      <div class="drawer-footer">
+        <div class="fee-line">
+          <span>Nyeri Rider Delivery</span>
+          <span id="deliveryFeeText">KES 150</span>
+        </div>
+        <div class="total-line">
+          <span>Total Payable</span>
+          <span>KES <span id="cartTotal">0</span></span>
+        </div>
+        <button class="primary-checkout-btn" id="openCheckoutModalBtn">Checkout with M-Pesa / Pickup →</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="quickViewModal">
+    <div class="modal-card quick-view-card">
+      <button class="round-close modal-close" id="closeQuickView">&times;</button>
+      <div id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- M-Pesa & Delivery Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-card checkout-card">
+      <button class="round-close modal-close" id="closeCheckoutModal">&times;</button>
+      <h2>Complete Your Chieni Order</h2>
+      <p class="modal-sub">Instant M-Pesa STK Push • Nyeri Delivery or Store Pickup</p>
+
+      <form id="checkoutForm" class="checkout-form">
+        <div class="fulfillment-toggle">
+          <label class="radio-card">
+            <input type="radio" name="fulfillment" value="delivery" checked />
+            <span>🛵 Nyeri Delivery</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="fulfillment" value="pickup" />
+            <span>🏪 Store Pickup (Free)</span>
+          </label>
+        </div>
+
+        <div class="form-group" id="zoneGroup">
+          <label for="deliveryZone">Delivery Estate / Area in Nyeri</label>
+          <select id="deliveryZone">
+            <option value="Nyeri CBD / Town Center">Nyeri CBD / Town Center</option>
+            <option value="King'ong'o">King'ong'o</option>
+            <option value="Skuta">Skuta</option>
+            <option value="Ruring'u">Ruring'u</option>
+            <option value="Kamakwa">Kamakwa</option>
+            <option value="Majengo / Classic">Majengo / Classic</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="customerName">Your Full Name</label>
+          <input type="text" id="customerName" placeholder="e.g. Vincent Tumuti" required />
+        </div>
+
+        <div class="form-group">
+          <label for="mpesaPhone">M-Pesa Phone Number</label>
+          <input type="tel" id="mpesaPhone" placeholder="07XX XXX XXX" required />
+        </div>
+
+        <div class="checkout-summary-box">
+          <span>Total to Pay via M-Pesa:</span>
+          <strong>KES <span id="modalPayTotal">0</span></strong>
+        </div>
+
+        <button type="submit" class="primary-checkout-btn">Send M-Pesa Prompt &amp; Place Order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Manager PIN Login Modal -->
+  <div class="modal-backdrop" id="managerLoginModal">
+    <div class="modal-card">
+      <button class="round-close modal-close" id="closeManagerLoginModal">&times;</button>
+      <h2>Manager Access Only</h2>
+      <p class="modal-sub">Enter your 4-digit manager PIN to unlock catalog management</p>
+
+      <form id="managerLoginForm" class="checkout-form">
+        <div class="form-group">
+          <label for="managerPinInput">Manager PIN</label>
+          <input type="password" id="managerPinInput" inputmode="numeric" maxlength="8" placeholder="Enter PIN (default: 1234)" required />
+        </div>
+        <button type="submit" class="primary-checkout-btn">Unlock Manager Controls</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Manager Add Product Modal -->
+  <div class="modal-backdrop" id="addProductModal">
+    <div class="modal-card">
+      <button class="round-close modal-close" id="closeAddProductModal">&times;</button>
+      <h2>Add Product (Manager)</h2>
+      <p class="modal-sub">New items save automatically to your browser catalog</p>
+
+      <form id="addProductForm" class="checkout-form">
+        <div class="form-group">
+          <label for="newProdName">Product Name</label>
+          <input type="text" id="newProdName" placeholder="e.g. Brookside Yoghurt 500ml" required />
+        </div>
+
+        <div class="form-group">
+          <label for="newProdCategory">Aisle Category</label>
+          <select id="newProdCategory">
+            <option value="produce">Fresh Produce</option>
+            <option value="dairy">Dairy &amp; Eggs</option>
+            <option value="bakery">Chieni Bakery</option>
+            <option value="pantry">Pantry &amp; Grains</option>
+            <option value="beverages">Tea &amp; Beverages</option>
+            <option value="household">Household</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="newProdUnit">Pack / Weight / Unit</label>
+          <input type="text" id="newProdUnit" placeholder="e.g. 500ml Cup" required />
+        </div>
+
+        <div class="form-group">
+          <label for="newProdPrice">Price (KES)</label>
+          <input type="number" id="newProdPrice" min="1" placeholder="e.g. 110" required />
+        </div>
+
+        <div class="form-group">
+          <label for="newProdImage">Image URL (optional)</label>
+          <input type="url" id="newProdImage" placeholder="https://... (leave blank for default)" />
+        </div>
+
+        <div class="form-group">
+          <label for="newProdDesc">Short Description (optional)</label>
+          <input type="text" id="newProdDesc" placeholder="Freshly stocked at Chieni Supermarket Nyeri." />
+        </div>
+
+        <button type="submit" class="primary-checkout-btn">Publish Product</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Rich Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:0.8rem;">
+          <div class="brand-mark">C</div>
+          <div>
+            <span class="brand-name">Chieni</span>
+            <span class="brand-sub">SUPERMARKET • NYERI</span>
+          </div>
+        </div>
+        <p class="footer-desc">Serving Nyeri Town families with fresh highland produce, daily baked goods, and affordable household essentials.</p>
+      </div>
+
+      <div>
+        <h4>Quick Aisles</h4>
+        <ul>
+          <li><a href="#aisles">Fresh Farm Produce</a></li>
+          <li><a href="#aisles">Dairy &amp; Kienyeji Eggs</a></li>
+          <li><a href="#aisles">Chieni Hot Bakery</a></li>
+          <li><a href="#deals">Weekly Combo Deals</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#branch">Nyeri Town Store Hours</a></li>
+          <li><a href="#loyalty">Chieni Rewards Club</a></li>
+          <li><a href="#branch">Delivery Coverage Areas</a></li>
+          <li><a href="#branch">M-Pesa &amp; Return Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Chieni Supermarket — Nyeri Town, Kenya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
