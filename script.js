@@ -146,6 +146,17 @@ const products = [
     desc: "Tough on grease, gentle on hands, with a crisp natural lemon scent.",
     image: "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=600&q=80"
   }
+  {
+    id:13,
+    name:"Regular Tampons(pack of 20)",
+    category:"20 Tampons periodcare",
+    unit:"Tampons",
+    price:350,
+    rating: 4.8,
+    tag:"Essentials",
+    desc:"Comfortable, leak-prof tampons with a smooth applicator for reliable protection"
+    image:"https://img.oaks.delivery/cdn-cgi/image/width=1600,fit=scale-down,format=auto/products/alko7393/08621d03dfa3-640.webp"
+  };
 ];
 
 let customProducts = JSON.parse(localStorage.getItem("chieni_custom_products")) || [];
